@@ -4,6 +4,39 @@
 ./build-ext
 ```
 
+### ext/nuvo_image/CMakeLists.txt
+
+```cmake
+...
+...
+
+set(GIFLIB_CONFIGURE
+        have_xmlto=no
+        --enable-shared=no
+        --prefix=${EXTERNAL_LIB_DIR}/giflib-5.1.4
+)
+ExternalProject_Add(
+        giflib
+        URL ${EXTERNAL_DIR}/giflib-5.1.4.tar.bz2
+        SOURCE_DIR ${EXTERNAL_SRC_DIR}/giflib-5.1.4
+        CONFIGURE_COMMAND ${EXTERNAL_SRC_DIR}/giflib-5.1.4/configure ${GIFLIB_CONFIGURE}
+        BUILD_IN_SOURCE 1
+)
+
+...
+...
+
+if (UNIX AND NOT APPLE)
+        add_dependencies(opencv mozjpeg)
+endif ()
+
+add_dependencies(opencv ffmpeg)
+add_dependencies(nuvo_image giflib opencv)
+
+...
+...
+```
+
 ### 구조
 
 ```
