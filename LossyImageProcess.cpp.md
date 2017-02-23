@@ -1,4 +1,4 @@
-#### lossy(image, filename, format: :jpeg, quality: :high, min: 55, max: 95, search: 5)
+#### lossy(image, filename, format: :jpeg, quality: 95, min: 55, max: 95, search: 5)
 
 이미지를 손실 포맷으로 압축하여 저장한다
 
