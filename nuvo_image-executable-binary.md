@@ -156,3 +156,5 @@
 --   cvconfig.h is in:              /Users/csjune/Projects/nuvo-image/ext/nuvo_image/external/src/opencv-3.2.0
 -- -----------------------------------------------------------------
 ```
+
+- Ubuntu와 macOS 둘 다 최대한 똑같이 컴파일하도록 한다.
