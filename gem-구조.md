@@ -27,10 +27,10 @@
 ### json 기반 메세지 예
 
 ```
-{}
-{"error":"invalid: process"}
+입력: {}
+출력: {"error":"invalid: process"}
 ```
 ```
-{"process":"read","from": "/Users/csjune/Projects/nuvo-image/spec/images/todd.gif"}
-{"flatten":"none","frames":21,"from":"\/Users\/csjune\/Projects\/nuvo-image\/spec\/images\/todd.gif","height":240,"process":"read","size":472973,"to":"temp-0","width":320}
+입력: {"process":"read","from": "/Users/csjune/Projects/nuvo-image/spec/images/todd.gif"}
+출력: {"flatten":"none","frames":21,"from":"\/Users\/csjune\/Projects\/nuvo-image\/spec\/images\/todd.gif","height":240,"process":"read","size":472973,"to":"temp-0","width":320}
 ```
