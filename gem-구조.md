@@ -1,12 +1,14 @@
+### `NuvoImage` module, `nuvo_image` executable binary
+
 ```
-┌─────────────────┐   json               ┌───────────────────────────┐
-│ NuvoImage(ruby) │ <------> stdin/stdout│ nuvo_image(native binary) │
-└─────────────────┘                      └───────────────────────────┘
+┌─────────────────┐   json               ┌────────────────────┐
+│ NuvoImage(ruby) │ <------> stdin/stdout│ nuvo_image(binary) │
+└─────────────────┘                      └────────────────────┘
 ```
 
-- NuvoImage 모듈에서 nuvo_image 프로세스를 띄워서 json 포맷을 기반으로 서로 통신하는 구조로 되어 있음.
-- 프로세스에 입력하고 출력을 얻는 것은 stdin/stdout을 통해서 하고 있음
-
+- NuvoImage 모듈에서 nuvo_image 프로세스를 띄워서 json 포맷을 기반으로 서로 통신하는 구조로 되어 있음. 프로세스에 입력하고 출력을 얻는 것은 stdin/stdout을 통해서 하고 있음.
+- nuvo_image 실행 파일을 라이브러리로 만들어서 Ruby쪽에서 바로 사용하지 않는 이유는 메모리 누수를 원천적으로 막기 위해서임.
+- nuvo_image 프로세스 띄우는 코드는 아래 참조
 ```ruby
 # process.rb
     def initialize
@@ -20,4 +22,15 @@
             end
       @stdin, @stdout, @thread = Open3.popen2(env, nuvo_image_process)
     end
+```
+
+### json 기반 메세지 예
+
+```
+{}
+{}
+```
+```
+{}
+{}
 ```
