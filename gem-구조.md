@@ -28,9 +28,9 @@
 
 ```
 {}
-{}
+{"error":"invalid: process"}
 ```
 ```
-{}
-{}
+{"process":"read","from": "/Users/csjune/Projects/nuvo-image/spec/images/todd.gif"}
+{"flatten":"none","frames":21,"from":"\/Users\/csjune\/Projects\/nuvo-image\/spec\/images\/todd.gif","height":240,"process":"read","size":472973,"to":"temp-0","width":320}
 ```
