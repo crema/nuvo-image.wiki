@@ -18,7 +18,7 @@
 
 ```ruby
 NuvoImage.process do |process|
-    image = process.read('test.png')  # => #<struct NuvoImage::Process::ReadResult id="temp-0", width=1500, height=2181, size=1834587, frames=nil>
-    jpeg = process.lossy(version, 'test.png', format: :jpeg, quality: :high, search: 3)
+    image = process.read('test.png')
+    jpeg = process.lossy(image, 'test.png', format: :jpeg, quality: :high, search: 3)
 end
 ```
