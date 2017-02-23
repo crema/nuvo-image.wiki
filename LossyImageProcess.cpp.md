@@ -23,3 +23,8 @@ NuvoImage.process do |process|
     jpeg = process.lossy(image, 'test.png', format: :jpeg, quality: :high, search: 3)
 end
 ```
+
+### SSIM
+
+> The structural similarity (SSIM) index is a method for predicting the perceived quality of digital television and cinematic pictures, as well as other kinds of digital images and videos
+
